@@ -2,3 +2,6 @@
   Content-Type: application/json
 /.well-known/assetlinks.json
   Content-Type: application/json
+
+/review/*
+  Access-Control-Allow-Origin: *
