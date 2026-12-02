@@ -1,0 +1,10 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.miclab.app",
+      "sha256_cert_fingerprints": ["83:61:DA:A3:9A:5E:EF:51:51:FB:B4:1D:A4:4C:CE:4C:C6:36:A3:1E:CE:4C:BC:E0:70:9D:B0:10:70:77:77:7E"]
+    }
+  }
+]

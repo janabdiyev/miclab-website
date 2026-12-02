@@ -1,0 +1,16 @@
+{
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "FTQT925TZ2.com.canabdiyev.miclab",
+        "appIDs": ["FTQT925TZ2.com.canabdiyev.miclab"],
+        "paths": ["/sing/*", "/live/*"],
+        "components": [
+          { "/": "/sing/*", "comment": "Sing this song invitations" },
+          { "/": "/live/*", "comment": "Live stage invitations" }
+        ]
+      }
+    ]
+  }
+}

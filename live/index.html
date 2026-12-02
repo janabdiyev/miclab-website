@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MicLab</title><meta name="robots" content="noindex">
+<script>
+// MicLab invitation link. With MicLab installed the phone opens the app directly
+// (universal link / Android app link) and this page never shows. Without it,
+// send the person straight to the right store to download MicLab.
+(function(){var ua=navigator.userAgent||"";
+var ios="https://apps.apple.com/app/miclab/id6755495875";
+var android="https://play.google.com/store/apps/details?id=com.miclab.app";
+var dest=/iPhone|iPad|iPod|Macintosh/.test(ua)&&("ontouchend" in document||/iPhone|iPad|iPod/.test(ua))?ios:/Android/.test(ua)?android:"https://www.miclab.app/#download";
+location.replace(dest);})();
+</script></head>
+<body style="background:#17140f;color:#f4ecdf;font-family:-apple-system,system-ui,sans-serif;text-align:center;padding-top:40vh">
+<noscript><a style="color:#ffc15e" href="https://www.miclab.app/#download">Download MicLab</a></noscript>
+</body></html>
